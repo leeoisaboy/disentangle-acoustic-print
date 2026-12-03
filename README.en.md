@@ -7,6 +7,7 @@
 <p align="center">
   <a href="README.md"><img alt="中文 README" src="https://img.shields.io/badge/中文-README-2f81f7?style=flat-square"></a>
   <a href="https://leeoisaboy.github.io/disentangle-acoustic-print/"><img alt="Live Studio" src="https://img.shields.io/badge/Live_Studio-Acoustic_Print_Studio-0ea5e9?style=flat-square"></a>
+  <a href="https://huggingface.co/datasets/Leeoisaboy/audiollm-latent-kws-bench"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Benchmark%20Dataset-FFD21E?style=flat-square"></a>
   <img alt="Version" src="https://img.shields.io/badge/version-0.4.0-6366f1?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square">
   <img alt="Tests" src="https://img.shields.io/badge/tests-30%20passing-2ea44f?style=flat-square">
